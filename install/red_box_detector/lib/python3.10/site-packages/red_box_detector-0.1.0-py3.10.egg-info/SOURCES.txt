@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../../build/red_box_detector/red_box_detector.egg-info/PKG-INFO
+../../build/red_box_detector/red_box_detector.egg-info/SOURCES.txt
+../../build/red_box_detector/red_box_detector.egg-info/dependency_links.txt
+../../build/red_box_detector/red_box_detector.egg-info/entry_points.txt
+../../build/red_box_detector/red_box_detector.egg-info/requires.txt
+../../build/red_box_detector/red_box_detector.egg-info/top_level.txt
+../../build/red_box_detector/red_box_detector.egg-info/zip-safe
+launch/red_box_detector.launch.py
+red_box_detector/__init__.py
+red_box_detector/red_box_detector_node.py
+resource/red_box_detector

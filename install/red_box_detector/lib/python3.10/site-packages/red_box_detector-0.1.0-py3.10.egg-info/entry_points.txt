@@ -1,0 +1,3 @@
+[console_scripts]
+red_box_detector_node = red_box_detector.red_box_detector_node:main
+

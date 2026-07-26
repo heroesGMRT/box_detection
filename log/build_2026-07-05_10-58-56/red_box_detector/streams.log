@@ -1,0 +1,21 @@
+[1.957s] Invoking command in '/home/heroes/Workspace/Box_Detection_ws/src/red_box_detector': PYTHONPATH=/home/heroes/Workspace/Box_Detection_ws/build/red_box_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/heroes/Workspace/Box_Detection_ws/install/red_box_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/red_box_detector build --build-base /home/heroes/Workspace/Box_Detection_ws/build/red_box_detector/build install --record /home/heroes/Workspace/Box_Detection_ws/build/red_box_detector/install.log --single-version-externally-managed install_data
+[2.680s] running egg_info
+[2.681s] writing ../../build/red_box_detector/red_box_detector.egg-info/PKG-INFO
+[2.682s] writing dependency_links to ../../build/red_box_detector/red_box_detector.egg-info/dependency_links.txt
+[2.683s] writing entry points to ../../build/red_box_detector/red_box_detector.egg-info/entry_points.txt
+[2.683s] writing requirements to ../../build/red_box_detector/red_box_detector.egg-info/requires.txt
+[2.683s] writing top-level names to ../../build/red_box_detector/red_box_detector.egg-info/top_level.txt
+[2.688s] reading manifest file '../../build/red_box_detector/red_box_detector.egg-info/SOURCES.txt'
+[2.690s] writing manifest file '../../build/red_box_detector/red_box_detector.egg-info/SOURCES.txt'
+[2.690s] running build
+[2.692s] running build_py
+[2.692s] running install
+[2.692s] running install_lib
+[2.696s] running install_data
+[2.696s] running install_egg_info
+[2.701s] removing '/home/heroes/Workspace/Box_Detection_ws/install/red_box_detector/lib/python3.10/site-packages/red_box_detector-0.1.0-py3.10.egg-info' (and everything under it)
+[2.701s] Copying ../../build/red_box_detector/red_box_detector.egg-info to /home/heroes/Workspace/Box_Detection_ws/install/red_box_detector/lib/python3.10/site-packages/red_box_detector-0.1.0-py3.10.egg-info
+[2.704s] running install_scripts
+[2.762s] Installing red_box_detector_node script to /home/heroes/Workspace/Box_Detection_ws/install/red_box_detector/lib/red_box_detector
+[2.763s] writing list of installed files to '/home/heroes/Workspace/Box_Detection_ws/build/red_box_detector/install.log'
+[2.843s] Invoked command in '/home/heroes/Workspace/Box_Detection_ws/src/red_box_detector' returned '0': PYTHONPATH=/home/heroes/Workspace/Box_Detection_ws/build/red_box_detector/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/heroes/Workspace/Box_Detection_ws/install/red_box_detector/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/red_box_detector build --build-base /home/heroes/Workspace/Box_Detection_ws/build/red_box_detector/build install --record /home/heroes/Workspace/Box_Detection_ws/build/red_box_detector/install.log --single-version-externally-managed install_data
